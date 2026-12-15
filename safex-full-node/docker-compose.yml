@@ -96,7 +96,7 @@ services:
   dashboard:
     # Self-contained image: nginx config + web page are baked in (no bind-mounted files).
     # Built by .github/workflows/docker-dashboard.yml in wg2kwf9fnz-wq/safex-node.
-    image: ghcr.io/wg2kwf9fnz-wq/safex-dashboard:1.7.4@sha256:745fc6dbc8fe000d5a381257c4ccf9cf3a32c8d52e12bda84eabf64b650842f8
+    image: ghcr.io/wg2kwf9fnz-wq/safex-dashboard:1.7.5@sha256:7a9bb663b2101d074db4b49e49074931af36f504611d46378a0c054bc0dc9f20
     restart: unless-stopped
     depends_on:
       - node
