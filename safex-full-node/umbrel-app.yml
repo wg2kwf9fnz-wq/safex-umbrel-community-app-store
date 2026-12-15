@@ -8,7 +8,7 @@ category: finance
 
 name: Safex Full Node
 
-version: "7.0.3-umbrel19"
+version: "7.0.3-umbrel20"
 
 tagline: Run a Safex full node with a built-in solo mining stratum server
 
@@ -51,10 +51,5 @@ submitter: wg2kwf9fnz-wq
 submission: https://github.com/wg2kwf9fnz-wq/safex-umbrel-community-app-store
 
 releaseNotes: >-
-  Dashboard refresh: the Node dashboard now uses a Nito-inspired, mobile-first layout with compact status cards and charts for recent block intervals and transactions per block, based on live Safex chain data. The dashboard image is updated to 1.7.4. The separate Mining / Stratum tab and its existing controls and data remain intact. Existing node and Stratum service configuration, ports and blockchain data are unchanged.
+  Dashboard visual refresh: the node and Mining / Stratum views now share a cohesive light theme with clearer hierarchy, more responsive metric cards, refined synchronization progress, tables and chart styling, and improved keyboard-focus states. Node and mining behavior, services, ports, and blockchain data are unchanged. The dashboard image is updated to 1.7.5.
 
-  Reliability improvements for nodes during initial blockchain synchronization. Dashboard requests now allow more time for slow node RPC responses, and overlapping node-status and chain-history polling requests are prevented to reduce request pileups and intermittent gateway errors. The Stratum service now allows more time for proxy startup and slow block-template RPC calls, improving resilience while the node is busy syncing.
-
-  The dashboard continues to include the "Use 100% of CPU" switch. By default the node uses about half of the available CPU threads at low priority to reduce system load during initial sync; enable the switch to use all available threads for faster synchronization. Changing this setting briefly restarts the node, and synchronization resumes from the existing blockchain data.
-
-  This update does not change the Safex daemon image, reset or prune blockchain data, or alter the existing CPU-mode behavior.
